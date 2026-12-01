@@ -1,0 +1,84 @@
+﻿engine,stratum,image,ref,hyp,cer,wer,ms,status
+stub-oracle,printed_clean,printed_clean_00.png,الحساسية تجاه البنسلين مسجلة في الملف,الحساسية تجاه البنسلين مسجلة في الملف,0.0,0.0,0,ok
+stub-oracle,printed_clean,printed_clean_01.png,أظهرت الأشعة التهابًا خفيفًا في الرئة اليمنى,أظهرت الأشعة التهابًا خفيفًا في الرئة اليمنى,0.0,0.0,0,ok
+stub-oracle,printed_clean,printed_clean_02.png,النتيجة المحتملة للعملية الجراحية مشجعة,النتيجة المحتملة للعملية الجراحية مشجعة,0.0,0.0,0,ok
+stub-oracle,printed_clean,printed_clean_03.png,نسبة السكر في الدم أعلى من المعدل الطبيعي,نسبة السكر في الدم أعلى من المعدل الطبيعي,0.0,0.0,0,ok
+stub-oracle,printed_clean,printed_clean_04.png,يُنصح بالراحة التامة لمدة ثلاثة أيام,يُنصح بالراحة التامة لمدة ثلاثة أيام,0.0,0.0,0,ok
+stub-oracle,printed_clean,printed_clean_05.png,يجب شرب كميات كافية من الماء يوميًا,يجب شرب كميات كافية من الماء يوميًا,0.0,0.0,0,ok
+stub-oracle,printed_clean,printed_clean_06.png,ارتفاع ضغط الدم يتطلب متابعة شهرية,ارتفاع ضغط الدم يتطلب متابعة شهرية,0.0,0.0,0,ok
+stub-oracle,printed_clean,printed_clean_07.png,يستمر العلاج أسبوعين ثم نعيد التقييم,يستمر العلاج أسبوعين ثم نعيد التقييم,0.0,0.0,0,ok
+stub-oracle,printed_clean,printed_clean_08.png,الحرارة ثمانية وثلاثون درجة والنبض منتظم,الحرارة ثمانية وثلاثون درجة والنبض منتظم,0.0,0.0,0,ok
+stub-oracle,printed_clean,printed_clean_09.png,المريض يشكو من ألم في الصدر منذ ثلاثة أيام,المريض يشكو من ألم في الصدر منذ ثلاثة أيام,0.0,0.0,0,ok
+stub-oracle,printed_noisy,printed_noisy_00.png,الحساسية تجاه البنسلين مسجلة في الملف,الحساسية تجاه البنسلين مسجلة في الملف,0.0,0.0,0,ok
+stub-oracle,printed_noisy,printed_noisy_01.png,أظهرت الأشعة التهابًا خفيفًا في الرئة اليمنى,أظهرت الأشعة التهابًا خفيفًا في الرئة اليمنى,0.0,0.0,0,ok
+stub-oracle,printed_noisy,printed_noisy_02.png,النتيجة المحتملة للعملية الجراحية مشجعة,النتيجة المحتملة للعملية الجراحية مشجعة,0.0,0.0,0,ok
+stub-oracle,printed_noisy,printed_noisy_03.png,نسبة السكر في الدم أعلى من المعدل الطبيعي,نسبة السكر في الدم أعلى من المعدل الطبيعي,0.0,0.0,0,ok
+stub-oracle,printed_noisy,printed_noisy_04.png,يُنصح بالراحة التامة لمدة ثلاثة أيام,يُنصح بالراحة التامة لمدة ثلاثة أيام,0.0,0.0,0,ok
+stub-oracle,printed_noisy,printed_noisy_05.png,يجب شرب كميات كافية من الماء يوميًا,يجب شرب كميات كافية من الماء يوميًا,0.0,0.0,0,ok
+stub-oracle,printed_noisy,printed_noisy_06.png,ارتفاع ضغط الدم يتطلب متابعة شهرية,ارتفاع ضغط الدم يتطلب متابعة شهرية,0.0,0.0,0,ok
+stub-oracle,printed_noisy,printed_noisy_07.png,يستمر العلاج أسبوعين ثم نعيد التقييم,يستمر العلاج أسبوعين ثم نعيد التقييم,0.0,0.0,0,ok
+stub-oracle,printed_noisy,printed_noisy_08.png,الحرارة ثمانية وثلاثون درجة والنبض منتظم,الحرارة ثمانية وثلاثون درجة والنبض منتظم,0.0,0.0,0,ok
+stub-oracle,printed_noisy,printed_noisy_09.png,المريض يشكو من ألم في الصدر منذ ثلاثة أيام,المريض يشكو من ألم في الصدر منذ ثلاثة أيام,0.0,0.0,0,ok
+stub-oracle,mixed_ar_en,mixed_ar_en_00.png,Omeprazole 20 mg قبل الفطور بنصف ساعة Amlodipine 5 mg قرص واحد يوميًا,Omeprazole 20 mg قبل الفطور بنصف ساعة Amlodipine 5 mg قرص واحد يوميًا,0.0,0.0,0,ok
+stub-oracle,mixed_ar_en,mixed_ar_en_01.png,Amlodipine 5 mg قرص واحد يوميًا,Amlodipine 5 mg قرص واحد يوميًا,0.0,0.0,0,ok
+stub-oracle,mixed_ar_en,mixed_ar_en_02.png,Ventolin inhaler رشة كل ست ساعات,Ventolin inhaler رشة كل ست ساعات,0.0,0.0,0,ok
+stub-oracle,mixed_ar_en,mixed_ar_en_03.png,Insulin Lantus 10 units قبل النوم Metformin 850 mg قرص صباحًا ومساءً,Insulin Lantus 10 units قبل النوم Metformin 850 mg قرص صباحًا ومساءً,0.0,0.0,0,ok
+stub-oracle,mixed_ar_en,mixed_ar_en_04.png,Metformin 850 mg قرص صباحًا ومساءً,Metformin 850 mg قرص صباحًا ومساءً,0.0,0.0,0,ok
+stub-oracle,mixed_ar_en,mixed_ar_en_05.png,Azithromycin 250 mg ثلاثة أيام متتالية,Azithromycin 250 mg ثلاثة أيام متتالية,0.0,0.0,0,ok
+stub-oracle,mixed_ar_en,mixed_ar_en_06.png,Amoxicillin 500 mg مرتين يوميًا بعد الأكل Paracetamol 650 mg عند اللزوم للحرارة,Amoxicillin 500 mg مرتين يوميًا بعد الأكل Paracetamol 650 mg عند اللزوم للحرارة,0.0,0.0,0,ok
+stub-oracle,mixed_ar_en,mixed_ar_en_07.png,Paracetamol 650 mg عند اللزوم للحرارة,Paracetamol 650 mg عند اللزوم للحرارة,0.0,0.0,0,ok
+stub-oracle,mixed_ar_en,mixed_ar_en_08.png,Omeprazole 20 mg قبل الفطور بنصف ساعة,Omeprazole 20 mg قبل الفطور بنصف ساعة,0.0,0.0,0,ok
+stub-oracle,mixed_ar_en,mixed_ar_en_09.png,Amlodipine 5 mg قرص واحد يوميًا,Amlodipine 5 mg قرص واحد يوميًا,0.0,0.0,0,ok
+stub-oracle,med_names,med_names_00.png,أوميبرازول 20 ملغ كبسولات,أوميبرازول 20 ملغ كبسولات,0.0,0.0,0,ok
+stub-oracle,med_names,med_names_01.png,أملوديبين 5 ملغ أقراص,أملوديبين 5 ملغ أقراص,0.0,0.0,0,ok
+stub-oracle,med_names,med_names_02.png,سالبوتامول بخاخ تنفسي,سالبوتامول بخاخ تنفسي,0.0,0.0,0,ok
+stub-oracle,med_names,med_names_03.png,إنسولين لانتوس وحدات دولية,إنسولين لانتوس وحدات دولية,0.0,0.0,0,ok
+stub-oracle,med_names,med_names_04.png,ميتفورمين 850 ملغ أقراص مغلفة,ميتفورمين 850 ملغ أقراص مغلفة,0.0,0.0,0,ok
+stub-oracle,med_names,med_names_05.png,أزيثروميسين 250 ملغ أقراص,أزيثروميسين 250 ملغ أقراص,0.0,0.0,0,ok
+stub-oracle,med_names,med_names_06.png,أموكسيسيلين 500 ملغ كبسولات,أموكسيسيلين 500 ملغ كبسولات,0.0,0.0,0,ok
+stub-oracle,med_names,med_names_07.png,باراسيتامول 650 ملغ أقراص,باراسيتامول 650 ملغ أقراص,0.0,0.0,0,ok
+stub-oracle,med_names,med_names_08.png,أوميبرازول 20 ملغ كبسولات,أوميبرازول 20 ملغ كبسولات,0.0,0.0,0,ok
+stub-oracle,med_names,med_names_09.png,أملوديبين 5 ملغ أقراص,أملوديبين 5 ملغ أقراص,0.0,0.0,0,ok
+tesseract(ara+eng),printed_clean,printed_clean_00.png,الحساسية تجاه البنسلين مسجلة في الملف,الحسا سيبة تجا ‎lo‏ لبنسلين مسجلة في الملف,0.2162,0.8333,349,ok
+tesseract(ara+eng),printed_clean,printed_clean_01.png,أظهرت الأشعة التهابًا خفيفًا في الرئة اليمنى,أظهرت الأشعة التهابًا خفيقًا في الرئة اليمنى,0.0227,0.1429,212,ok
+tesseract(ara+eng),printed_clean,printed_clean_02.png,النتيجة المحتملة للعملية الجراحية مشجعة,,1.0,1.0,102,ok
+tesseract(ara+eng),printed_clean,printed_clean_03.png,نسبة السكر في الدم أعلى من المعدل الطبيعي,نسبة السكر في الدم أعلى من المعدل الطبيعي,0.0,0.0,240,ok
+tesseract(ara+eng),printed_clean,printed_clean_04.png,يُنصح بالراحة التامة لمدة ثلاثة أيام,يُنصح بالراحة التامة لمدة ثلاثة أيام,0.0,0.0,202,ok
+tesseract(ara+eng),printed_clean,printed_clean_05.png,يجب شرب كميات كافية من الماء يوميًا,,1.0,1.0,95,ok
+tesseract(ara+eng),printed_clean,printed_clean_06.png,ارتفاع ضغط الدم يتطلب متابعة شهرية,ارتفاع ضغط الدم يتطلب متابعة شهرية,0.0,0.0,254,ok
+tesseract(ara+eng),printed_clean,printed_clean_07.png,يستمر العلاج أسبوعين ثم نعيد التقييم,,1.0,1.0,99,ok
+tesseract(ara+eng),printed_clean,printed_clean_08.png,الحرارة ثمانية وثلاثون درجة والنبض منتظم,الحرارة ثمانية وثلاثون درجة والنبض منتظم,0.0,0.0,186,ok
+tesseract(ara+eng),printed_clean,printed_clean_09.png,المريض يشكو من ألم في الصدر منذ ثلاثة أيام,المريض يشكو من ألم في الصدر منذ ثلاثة أيام,0.0,0.0,198,ok
+tesseract(ara+eng),printed_noisy,printed_noisy_00.png,الحساسية تجاه البنسلين مسجلة في الملف,الحساسية تجاه البتسلين مسجلة في الملف,0.027,0.1667,326,ok
+tesseract(ara+eng),printed_noisy,printed_noisy_01.png,أظهرت الأشعة التهابًا خفيفًا في الرئة اليمنى,+ ‏في الرئة النمني.‎ Uae Clgall ‏أظهرت الأشعه‎ ٠,0.8409,1.2857,354,ok
+tesseract(ara+eng),printed_noisy,printed_noisy_02.png,النتيجة المحتملة للعملية الجراحية مشجعة,,1.0,1.0,98,ok
+tesseract(ara+eng),printed_noisy,printed_noisy_03.png,نسبة السكر في الدم أعلى من المعدل الطبيعي,: نسية السكر في ‎pall‏ أعلى من المعدل ‎aula)‏,0.3902,0.5,288,ok
+tesseract(ara+eng),printed_noisy,printed_noisy_04.png,يُنصح بالراحة التامة لمدة ثلاثة أيام,يُنصح بالراحة التامة لمدة ثلاثة ‎pli‏,0.1389,0.1667,299,ok
+tesseract(ara+eng),printed_noisy,printed_noisy_05.png,يجب شرب كميات كافية من الماء يوميًا,"يجب شرب كميات كافية من الماء ‎os,‏",0.1714,0.1429,297,ok
+tesseract(ara+eng),printed_noisy,printed_noisy_06.png,ارتفاع ضغط الدم يتطلب متابعة شهرية,ارتفاع ضغط الدم يتطلب متابعة شهرية,0.0,0.0,198,ok
+tesseract(ara+eng),printed_noisy,printed_noisy_07.png,يستمر العلاج أسبوعين ثم نعيد التقييم,,1.0,1.0,93,ok
+tesseract(ara+eng),printed_noisy,printed_noisy_08.png,الحرارة ثمانية وثلاثون درجة والنبض منتظم,: ‏منتظم‎ x ‏لنبض‎ ad Ig a> > ‏رة ثمانية وثلاثون‎ Lol,1.1,2.0,412,ok
+tesseract(ara+eng),printed_noisy,printed_noisy_09.png,المريض يشكو من ألم في الصدر منذ ثلاثة أيام,المريض يشكو. من ألم ْ في الصدر منذ ثلاثة أيام,0.0714,0.2222,243,ok
+tesseract(ara+eng),mixed_ar_en,mixed_ar_en_00.png,Omeprazole 20 mg قبل الفطور بنصف ساعة Amlodipine 5 mg قرص واحد يوميًا,"‎Omeprazole 20 mg‏ قبل الفطور بنصف ساعة
+‎Amlodipine 5 mg‏ قرص واحد يوميًا",0.0725,0.3077,610,ok
+tesseract(ara+eng),mixed_ar_en,mixed_ar_en_01.png,Amlodipine 5 mg قرص واحد يوميًا,og: ‏قرص واحد‎ Amlodipine 5 mg,0.9677,1.0,268,ok
+tesseract(ara+eng),mixed_ar_en,mixed_ar_en_02.png,Ventolin inhaler رشة كل ست ساعات,"‎aw, Ventolin inhaler‏ كل ست ساعات",0.2812,0.5,332,ok
+tesseract(ara+eng),mixed_ar_en,mixed_ar_en_03.png,Insulin Lantus 10 units قبل النوم Metformin 850 mg قرص صباحًا ومساءً,"‎Insulin Lantus 10 units‏ قبل النوم
+‎Metformin 850 mg‏ قرص صباحًا ومساءً",0.0735,0.3333,540,ok
+tesseract(ara+eng),mixed_ar_en,mixed_ar_en_04.png,Metformin 850 mg قرص صباحًا ومساءً,‎Metformin 850 mg‏ قرص صباحًا ومساءً,0.0588,0.3333,350,ok
+tesseract(ara+eng),mixed_ar_en,mixed_ar_en_05.png,Azithromycin 250 mg ثلاثة أيام متتالية,‎Azithromycin 250 mg‏ ثلاثة أيام متتالية,0.0526,0.3333,290,ok
+tesseract(ara+eng),mixed_ar_en,mixed_ar_en_06.png,Amoxicillin 500 mg مرتين يوميًا بعد الأكل Paracetamol 650 mg عند اللزوم للحرارة,"‎Amoxicillin 500 mg‏ مرتين يوميًا بعد الأكل
+‎Paracetamol 650 mg‏ عند اللزوم للحرارة",0.0633,0.3077,597,ok
+tesseract(ara+eng),mixed_ar_en,mixed_ar_en_07.png,Paracetamol 650 mg عند اللزوم للحرارة,‎Paracetamol 650 mg‏ عند اللزوم للحرارة,0.0541,0.3333,307,ok
+tesseract(ara+eng),mixed_ar_en,mixed_ar_en_08.png,Omeprazole 20 mg قبل الفطور بنصف ساعة,‎Omeprazole 20 mg‏ قبل الفطور بنصف ساعة,0.0541,0.2857,378,ok
+tesseract(ara+eng),mixed_ar_en,mixed_ar_en_09.png,Amlodipine 5 mg قرص واحد يوميًا,og: ‏قرص واحد‎ Amlodipine 5 mg,0.9677,1.0,272,ok
+tesseract(ara+eng),med_names,med_names_00.png,أوميبرازول 20 ملغ كبسولات,أوميبرازول 20 ملغ كبسولات,0.0,0.0,194,ok
+tesseract(ara+eng),med_names,med_names_01.png,أملوديبين 5 ملغ أقراص,أملوديبين 5 ملغ أقراص,0.0,0.0,151,ok
+tesseract(ara+eng),med_names,med_names_02.png,سالبوتامول بخاخ تنفسي,سالبوتامول بخاخ تنفسي,0.0,0.0,141,ok
+tesseract(ara+eng),med_names,med_names_03.png,إنسولين لانتوس وحدات دولية,إنسولين لانتوس وحدات دولية,0.0,0.0,167,ok
+tesseract(ara+eng),med_names,med_names_04.png,ميتفورمين 850 ملغ أقراص مغلفة,ميتفورمين 850 ملغ أقراص مغلفة,0.0,0.0,199,ok
+tesseract(ara+eng),med_names,med_names_05.png,أزيثروميسين 250 ملغ أقراص,أزيثروميسين 250 ملغ أقراص,0.0,0.0,172,ok
+tesseract(ara+eng),med_names,med_names_06.png,أموكسيسيلين 500 ملغ كبسولات,أموكسيسيلين 500 ملغ كبسولات,0.0,0.0,195,ok
+tesseract(ara+eng),med_names,med_names_07.png,باراسيتامول 650 ملغ أقراص,باراسيتامول 650 ملغ أقراص,0.0,0.0,154,ok
+tesseract(ara+eng),med_names,med_names_08.png,أوميبرازول 20 ملغ كبسولات,أوميبرازول 20 ملغ كبسولات,0.0,0.0,178,ok
+tesseract(ara+eng),med_names,med_names_09.png,أملوديبين 5 ملغ أقراص,أملوديبين 5 ملغ أقراص,0.0,0.0,156,ok

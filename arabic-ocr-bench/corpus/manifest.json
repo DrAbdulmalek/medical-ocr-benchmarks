@@ -1,0 +1,14 @@
+{
+  "count": 40,
+  "strata": {
+    "printed_clean": 10,
+    "printed_noisy": 10,
+    "mixed_ar_en": 10,
+    "med_names": 10
+  },
+  "fonts": [
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+  ],
+  "seed": 42
+}

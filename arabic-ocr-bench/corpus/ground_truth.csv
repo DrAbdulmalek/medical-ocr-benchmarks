@@ -1,0 +1,41 @@
+﻿image,stratum,text
+printed_clean_00.png,printed_clean,الحساسية تجاه البنسلين مسجلة في الملف
+printed_clean_01.png,printed_clean,أظهرت الأشعة التهابًا خفيفًا في الرئة اليمنى
+printed_clean_02.png,printed_clean,النتيجة المحتملة للعملية الجراحية مشجعة
+printed_clean_03.png,printed_clean,نسبة السكر في الدم أعلى من المعدل الطبيعي
+printed_clean_04.png,printed_clean,يُنصح بالراحة التامة لمدة ثلاثة أيام
+printed_clean_05.png,printed_clean,يجب شرب كميات كافية من الماء يوميًا
+printed_clean_06.png,printed_clean,ارتفاع ضغط الدم يتطلب متابعة شهرية
+printed_clean_07.png,printed_clean,يستمر العلاج أسبوعين ثم نعيد التقييم
+printed_clean_08.png,printed_clean,الحرارة ثمانية وثلاثون درجة والنبض منتظم
+printed_clean_09.png,printed_clean,المريض يشكو من ألم في الصدر منذ ثلاثة أيام
+printed_noisy_00.png,printed_noisy,الحساسية تجاه البنسلين مسجلة في الملف
+printed_noisy_01.png,printed_noisy,أظهرت الأشعة التهابًا خفيفًا في الرئة اليمنى
+printed_noisy_02.png,printed_noisy,النتيجة المحتملة للعملية الجراحية مشجعة
+printed_noisy_03.png,printed_noisy,نسبة السكر في الدم أعلى من المعدل الطبيعي
+printed_noisy_04.png,printed_noisy,يُنصح بالراحة التامة لمدة ثلاثة أيام
+printed_noisy_05.png,printed_noisy,يجب شرب كميات كافية من الماء يوميًا
+printed_noisy_06.png,printed_noisy,ارتفاع ضغط الدم يتطلب متابعة شهرية
+printed_noisy_07.png,printed_noisy,يستمر العلاج أسبوعين ثم نعيد التقييم
+printed_noisy_08.png,printed_noisy,الحرارة ثمانية وثلاثون درجة والنبض منتظم
+printed_noisy_09.png,printed_noisy,المريض يشكو من ألم في الصدر منذ ثلاثة أيام
+mixed_ar_en_00.png,mixed_ar_en,Omeprazole 20 mg قبل الفطور بنصف ساعة Amlodipine 5 mg قرص واحد يوميًا
+mixed_ar_en_01.png,mixed_ar_en,Amlodipine 5 mg قرص واحد يوميًا
+mixed_ar_en_02.png,mixed_ar_en,Ventolin inhaler رشة كل ست ساعات
+mixed_ar_en_03.png,mixed_ar_en,Insulin Lantus 10 units قبل النوم Metformin 850 mg قرص صباحًا ومساءً
+mixed_ar_en_04.png,mixed_ar_en,Metformin 850 mg قرص صباحًا ومساءً
+mixed_ar_en_05.png,mixed_ar_en,Azithromycin 250 mg ثلاثة أيام متتالية
+mixed_ar_en_06.png,mixed_ar_en,Amoxicillin 500 mg مرتين يوميًا بعد الأكل Paracetamol 650 mg عند اللزوم للحرارة
+mixed_ar_en_07.png,mixed_ar_en,Paracetamol 650 mg عند اللزوم للحرارة
+mixed_ar_en_08.png,mixed_ar_en,Omeprazole 20 mg قبل الفطور بنصف ساعة
+mixed_ar_en_09.png,mixed_ar_en,Amlodipine 5 mg قرص واحد يوميًا
+med_names_00.png,med_names,أوميبرازول 20 ملغ كبسولات
+med_names_01.png,med_names,أملوديبين 5 ملغ أقراص
+med_names_02.png,med_names,سالبوتامول بخاخ تنفسي
+med_names_03.png,med_names,إنسولين لانتوس وحدات دولية
+med_names_04.png,med_names,ميتفورمين 850 ملغ أقراص مغلفة
+med_names_05.png,med_names,أزيثروميسين 250 ملغ أقراص
+med_names_06.png,med_names,أموكسيسيلين 500 ملغ كبسولات
+med_names_07.png,med_names,باراسيتامول 650 ملغ أقراص
+med_names_08.png,med_names,أوميبرازول 20 ملغ كبسولات
+med_names_09.png,med_names,أملوديبين 5 ملغ أقراص
